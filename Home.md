@@ -36,4 +36,30 @@ aaaaaaaaaaaaaaaaaaaaaaaa
 
 # Use of Conflate: End
 
+# Type Casting
+<img width="1634" height="468" alt="image" src="https://github.com/user-attachments/assets/e7c7fbce-c900-44a6-8af3-aeb6b18e0414" />
 
+```python
+total_users = "500"
+new_users = 5
+
+# Type casting the string to an integer before adding
+grand_total = int(total_users) + new_users
+
+```
+<img width="1552" height="288" alt="image" src="https://github.com/user-attachments/assets/37333540-2954-4a8d-9313-902befe76106" />
+
+```python
+is_subscribed = "True"
+has_completed_trial = False
+
+# The system should grant access if they are subscribed OR if they completed the trial
+if is_subscribed or has_completed_trial:
+    print("Access Granted")
+else:
+    print("Access Denied")
+
+```
+<img width="1698" height="786" alt="image" src="https://github.com/user-attachments/assets/a7f343c1-ace5-4662-99f4-d24bc3cacc0c" />
+
+<img width="1636" height="974" alt="image" src="https://github.com/user-attachments/assets/3ae929a3-a583-4966-b2e7-dda9497cd705" />
