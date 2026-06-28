@@ -79,3 +79,14 @@ print(programming_languages[0])  # Outputs: Python
 print(programming_languages[2])  # Outputs: C++
 ```
 <img width="1550" height="266" alt="image" src="https://github.com/user-attachments/assets/624cf1fc-7e7c-4d01-978f-0e1d13006ed2" />
+
+```python
+active_servers = ["Server_A", "Server_B", "Server_C", "Server_D"]
+
+# The AI wants to grab the last server ("Server_D")
+last_index = len(active_servers)
+target_server = active_servers[last_index]
+
+print(target_server)
+```
+<img width="1618" height="888" alt="image" src="https://github.com/user-attachments/assets/2875d1a9-f8d4-4486-acb0-5c48d355b93e" />
