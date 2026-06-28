@@ -12,3 +12,15 @@ grand_total = total_users + new_users
 print(grand_total)
 ```
 <img width="1596" height="784" alt="image" src="https://github.com/user-attachments/assets/cb62588f-b89b-4fcd-a5ed-b67e4eae6cdb" />
+
+<img width="1436" height="602" alt="image" src="https://github.com/user-attachments/assets/5943c1ca-4afb-43ee-8193-f5945cdaca11" />
+<img width="1684" height="586" alt="image" src="https://github.com/user-attachments/assets/147b910f-6784-43ef-8d51-a0a4b2476b13" />
+
+```python
+total_users = 500
+new_users = 5
+grand_total = total_users + new_users 
+print(grand_total)
+```
+<img width="1846" height="986" alt="image" src="https://github.com/user-attachments/assets/49c67591-12d1-4b2e-b92a-a73b5ba21347" />
+<img width="1544" height="466" alt="image" src="https://github.com/user-attachments/assets/c8b2ec04-3cff-459c-9172-fdad6f3342e5" />
