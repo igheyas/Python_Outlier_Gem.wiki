@@ -36,3 +36,13 @@ print(grand_total)
 <img width="1810" height="1016" alt="image" src="https://github.com/user-attachments/assets/8485525a-cb17-4d48-b431-8a0ef4cc1a27" />
 <img width="1810" height="1016" alt="image" src="https://github.com/user-attachments/assets/67867fe3-d13e-4e6a-a696-aa071ad9f704" />
 <img width="1804" height="484" alt="image" src="https://github.com/user-attachments/assets/c9e38702-0362-443c-b3b7-b684b54ce686" />
+
+# Use of Conflate: Start
+<img width="1528" height="844" alt="image" src="https://github.com/user-attachments/assets/09b5b571-0a4b-4815-b27c-d9ec43f5ddf6" />
+
+<img width="834" height="248" alt="image" src="https://github.com/user-attachments/assets/3d67df94-133e-4376-abca-a64e3b79e644" />
+<img width="1456" height="782" alt="image" src="https://github.com/user-attachments/assets/8060bf2e-3376-461b-86b6-46d0629b463f" />
+<img width="1494" height="846" alt="image" src="https://github.com/user-attachments/assets/ad646454-7044-4e71-8e39-3c17d0cb2128" />
+<img width="1394" height="416" alt="image" src="https://github.com/user-attachments/assets/97d88d25-c670-467e-9f7d-9158823783ac" />
+
+# Use of Conflate: End
