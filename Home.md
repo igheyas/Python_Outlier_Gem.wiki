@@ -24,3 +24,15 @@ print(grand_total)
 ```
 <img width="1846" height="986" alt="image" src="https://github.com/user-attachments/assets/49c67591-12d1-4b2e-b92a-a73b5ba21347" />
 <img width="1544" height="466" alt="image" src="https://github.com/user-attachments/assets/c8b2ec04-3cff-459c-9172-fdad6f3342e5" />
+<img width="904" height="312" alt="image" src="https://github.com/user-attachments/assets/06c18077-98f1-448b-b7bc-49b870ed39c0" />
+<img width="1636" height="1032" alt="image" src="https://github.com/user-attachments/assets/d3ca7b94-96a1-413c-b700-2615cd51abc7" />
+<img width="1532" height="158" alt="image" src="https://github.com/user-attachments/assets/e6a776e8-127d-4b8f-9cdc-8f7fbed8ef62" />
+<img width="1354" height="1038" alt="image" src="https://github.com/user-attachments/assets/d9a6f238-8f7b-477f-85f8-9d25aeff2ed3" />
+<img width="1376" height="634" alt="image" src="https://github.com/user-attachments/assets/b583e5f1-728b-44ef-b1f3-c2e7ac43fb25" />
+<img width="1672" height="704" alt="image" src="https://github.com/user-attachments/assets/c7b0bfea-43e3-4aa9-994e-be01b0385ff1" />
+<img width="1070" height="860" alt="image" src="https://github.com/user-attachments/assets/2d0252eb-a0bf-4cf6-957e-6c253bb2743c" />
+<img width="1644" height="690" alt="image" src="https://github.com/user-attachments/assets/94892266-0463-4f6e-bfcf-2e29139d9165" />
+<img width="1106" height="1156" alt="image" src="https://github.com/user-attachments/assets/e72da0ae-1982-47bf-b2a8-6591067af4e8" />
+<img width="1810" height="1016" alt="image" src="https://github.com/user-attachments/assets/8485525a-cb17-4d48-b431-8a0ef4cc1a27" />
+<img width="1810" height="1016" alt="image" src="https://github.com/user-attachments/assets/67867fe3-d13e-4e6a-a696-aa071ad9f704" />
+<img width="1804" height="484" alt="image" src="https://github.com/user-attachments/assets/c9e38702-0362-443c-b3b7-b684b54ce686" />
