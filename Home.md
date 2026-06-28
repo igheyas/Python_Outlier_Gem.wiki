@@ -63,3 +63,19 @@ else:
 <img width="1698" height="786" alt="image" src="https://github.com/user-attachments/assets/a7f343c1-ace5-4662-99f4-d24bc3cacc0c" />
 
 <img width="1636" height="974" alt="image" src="https://github.com/user-attachments/assets/3ae929a3-a583-4966-b2e7-dda9497cd705" />
+<img width="1666" height="798" alt="image" src="https://github.com/user-attachments/assets/aa9d8f63-cc8c-4002-aa92-7bee517f4e24" />
+<img width="1592" height="336" alt="image" src="https://github.com/user-attachments/assets/28cac47f-6eac-4abf-afa0-8afa4e78b4a3" />
+
+# Topic 3: Lists and Indexing
+<img width="1212" height="158" alt="image" src="https://github.com/user-attachments/assets/e7986e76-39fe-4263-8ac8-c6abdc6ee109" />
+
+```python
+programming_languages = ["Python", "JavaScript", "C++", "Java"]
+```
+<img width="1576" height="336" alt="image" src="https://github.com/user-attachments/assets/c8956d34-ab5a-421d-8ccc-cf5c9f416a0e" />
+
+```python
+print(programming_languages[0])  # Outputs: Python
+print(programming_languages[2])  # Outputs: C++
+```
+<img width="1550" height="266" alt="image" src="https://github.com/user-attachments/assets/624cf1fc-7e7c-4d01-978f-0e1d13006ed2" />
