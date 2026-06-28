@@ -90,3 +90,14 @@ target_server = active_servers[last_index]
 print(target_server)
 ```
 <img width="1618" height="888" alt="image" src="https://github.com/user-attachments/assets/2875d1a9-f8d4-4486-acb0-5c48d355b93e" />
+
+# Explanation off-by-one error: Start
+
+<img width="1838" height="1012" alt="image" src="https://github.com/user-attachments/assets/86386fd7-1cb2-4f55-bb1c-83ba63550fba" />
+<img width="1618" height="912" alt="image" src="https://github.com/user-attachments/assets/5224a0e7-4db6-455e-b19c-f3c9d6901c74" />
+<img width="1536" height="662" alt="image" src="https://github.com/user-attachments/assets/0156c022-9463-4edf-87c3-957e85eccf39" />
+<img width="1522" height="780" alt="image" src="https://github.com/user-attachments/assets/ca6b20d5-3b45-4e48-964b-540990960f5c" />
+<img width="1566" height="1134" alt="image" src="https://github.com/user-attachments/assets/59acc5d0-5076-4424-aef9-cd80be2b9419" />
+<img width="1704" height="1106" alt="image" src="https://github.com/user-attachments/assets/b63bbbbd-cdbc-4954-8874-a86cf9ce2e1f" />
+
+# Explanation off-by-one error: End
