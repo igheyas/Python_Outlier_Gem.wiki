@@ -24,6 +24,7 @@ print(grand_total)
 ```
 <img width="1846" height="986" alt="image" src="https://github.com/user-attachments/assets/49c67591-12d1-4b2e-b92a-a73b5ba21347" />
 <img width="1544" height="466" alt="image" src="https://github.com/user-attachments/assets/c8b2ec04-3cff-459c-9172-fdad6f3342e5" />
+aaaaaaaaaaaaaaaaaaaaaaaa
 <img width="904" height="312" alt="image" src="https://github.com/user-attachments/assets/06c18077-98f1-448b-b7bc-49b870ed39c0" />
 <img width="1636" height="1032" alt="image" src="https://github.com/user-attachments/assets/d3ca7b94-96a1-413c-b700-2615cd51abc7" />
 <img width="1532" height="158" alt="image" src="https://github.com/user-attachments/assets/e6a776e8-127d-4b8f-9cdc-8f7fbed8ef62" />
