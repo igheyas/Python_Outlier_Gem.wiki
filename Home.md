@@ -124,3 +124,45 @@ print(target_server)
 
 
 # Meanin: idiomatic: end 
+
+# Dictionary
+<img width="1606" height="436" alt="image" src="https://github.com/user-attachments/assets/f7df867a-bdac-4fec-bf27-c1aa20e1f979" />
+
+```python
+# A dictionary representing a user profile
+user_profile = {
+    "username": "coder_99",
+    "email": "coder@mail.com",
+    "is_admin": True
+}
+```
+<img width="1264" height="172" alt="image" src="https://github.com/user-attachments/assets/93e53e19-b0f2-4ba9-876b-40d78453e580" />
+
+```python
+print(user_profile["username"])  # Outputs: coder_99
+```
+<img width="1532" height="240" alt="image" src="https://github.com/user-attachments/assets/1ed0e4c3-cadf-4f3e-8496-67e6a59d77c3" />
+
+```python
+# This will crash because "phone_number" does not exist in our dictionary
+print(user_profile["phone_number"])  # Throws KeyError!
+```
+<img width="1516" height="258" alt="image" src="https://github.com/user-attachments/assets/dc978766-cdb6-41ed-8e8f-8c2e1acdb340" />
+
+```python
+checkout_data = {
+    "item": "Laptop",
+    "price": 1200,
+    "currency": "USD"
+}
+
+# The AI looks for the 'discount_code' key
+if checkout_data["discount_code"] == None:
+    print("No discount applied")
+else:
+    print("Discount code found!")
+```
+<img width="1604" height="678" alt="image" src="https://github.com/user-attachments/assets/674b775c-ff8c-409b-89d9-f76b1b0dc0d1" />
+<img width="1364" height="804" alt="image" src="https://github.com/user-attachments/assets/963cda3a-5374-416b-bf95-185a35b74e82" />
+<img width="1194" height="580" alt="image" src="https://github.com/user-attachments/assets/54ff88ae-10a1-4e19-b554-eff06c4a54d5" />
+<img width="1000" height="584" alt="image" src="https://github.com/user-attachments/assets/fa431c8e-89e7-4af2-b5ea-4ec7a29d8316" />
