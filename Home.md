@@ -116,3 +116,11 @@ print(target_server)
 <img width="1820" height="1004" alt="image" src="https://github.com/user-attachments/assets/8b7c6b21-5f58-4a19-bb5c-d47a6cd15a08" />
 <img width="1764" height="406" alt="image" src="https://github.com/user-attachments/assets/7e4e92c8-9a96-405f-bd22-69d6162fb8af" />
 <img width="1802" height="480" alt="image" src="https://github.com/user-attachments/assets/35f35b92-fcc5-488c-acfb-12e7c1e34082" />
+
+# Meaning : idiomatic: start
+<img width="1516" height="1162" alt="image" src="https://github.com/user-attachments/assets/5614d808-4e1e-4363-8648-59c08fe5ee69" />
+
+<img width="1466" height="734" alt="image" src="https://github.com/user-attachments/assets/5598f228-b272-4ef5-9378-6a32a7a034de" />
+
+
+# Meanin: idiomatic: end 
