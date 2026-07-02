@@ -101,3 +101,18 @@ print(target_server)
 <img width="1704" height="1106" alt="image" src="https://github.com/user-attachments/assets/b63bbbbd-cdbc-4954-8874-a86cf9ce2e1f" />
 
 # Explanation off-by-one error: End
+
+
+The correct code is:
+```python
+active_servers = ["Server_A", "Server_B", "Server_C", "Server_D"]
+
+# The AI wants to grab the last server ("Server_D")
+last_index = len(active_servers)
+target_server = active_servers[last_index-1]
+
+print(target_server)
+```
+<img width="1820" height="1004" alt="image" src="https://github.com/user-attachments/assets/8b7c6b21-5f58-4a19-bb5c-d47a6cd15a08" />
+<img width="1764" height="406" alt="image" src="https://github.com/user-attachments/assets/7e4e92c8-9a96-405f-bd22-69d6162fb8af" />
+<img width="1802" height="480" alt="image" src="https://github.com/user-attachments/assets/35f35b92-fcc5-488c-acfb-12e7c1e34082" />
